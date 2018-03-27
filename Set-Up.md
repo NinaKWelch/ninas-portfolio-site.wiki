@@ -35,16 +35,31 @@ There are [few options](https://sass-lang.com/install) for installing Sass globa
 * To get the newest version of [Ruby](https://www.ruby-lang.org/en/), run `brew install ruby`
 * To install Sass, run `sudo gem install sass`
 
-## [Image Magick](https://www.imagemagick.org/script/index.php)
-ImageMagick is a free and open-source software suite for displaying, converting, and editing raster image and vector image files
+### [Image Magick](https://www.imagemagick.org/script/index.php)
+ImageMagick is a free and open-source software suite for displaying, converting, and editing raster image and vector image files.
 * To install Image Magick, run `brew install imagemagick`
 
-## [Graphics Magick](http://www.graphicsmagick.org/)
+### [Graphics Magick](http://www.graphicsmagick.org/)
 GraphicsMagick is a robust collection of tools and libraries to read, write, and manipulate an image in any of the more popular image formats including GIF, JPEG, PNG, PDF, and WebP. 
 * To install Image Magick, run `brew install graphicsmagick`
 
-## Homebrew manitenance
+## Homebrew maintenance
 * To check what packages are installed, run `brew list`
 * To check that Homebrew is up to date, run `brew update`
 * To update packages, run `brew upgrade`
 * To check if all packages are working without issues, run `brew doctor`
+
+***
+
+## Setting up the project files
++ Create a project folder with three subfolders: **css**, **img** and **js**
++ Create `index.html` and place it in the project folder
++ Create `styles.css` and place it in the **css** subfolder
++ Create `scripts.css` and place it in the **js** subfolder
++ Create `README.md` and place it in the project folder
++ Create `package.json` file (required for projects that use Node.js)
+    - Open Terminal and go to the project directory, ie. `cd name/project`
+    - Run `npm init` to create a basic `package.json` 
++ Install the latest version of Grunt in the project folder with command `npm install grunt --save-dev`
++ Create a basic `gruntfile.js`and place it in the project folder
+     - More info at [https://gruntjs.com/getting-started](https://gruntjs.com/getting-started)
