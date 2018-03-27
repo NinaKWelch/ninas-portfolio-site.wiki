@@ -1,1 +1,36 @@
-Test
+# Guide to setting up a project
+
+## Seting up a local server for iOS
+
+1. Install [XCode Developer Toolset](https://developer.apple.com/xcode/)
+2. Install [Homebrew Package Manager for macOS](https://brew.sh/)
+3. Open the Terminal and install latest version of [Python Programming Language](https://www.python.org/) via Homebrew with `brew install python`
+4. In Terminal, open the project directory, ie. `cd name/project`
+5. Then run `python -m http.server 8000` (for Python 3)
+6. To view the project, write http://127.0.0.1:8000 to the address bar in your browser
+7. To exit the local server, go to the terminal and press **control + C**
+
+## Installing [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com)
+Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code server-side.
+
+* Open the Terminal and install Node.js globally via Homebrew with `brew install node`
+* If Node.js is already installed, run `brew update` and then `brew upgrade node`
+to ensure you're using the latest version
+* Once Node.js is installed, check that it has the latest version of **npm** JavaScript package manager (npm gets updated more frequently than Node.js). To test, run `npm -v`. If npm needs to be updated, run `npm install npm@latest -g`
+
+## Installing other global packages
+
+### [Grunt](https://gruntjs.com/)
+Grunt is a JavaScript task runner, a tool used to automatically perform frequent tasks such as minification, compilation, unit testing, and linting.
+* Go to Terminal and run `npm install -g grunt-cli`
+
+### [Git](https://git-scm.com/)
+Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people.
+* Go to Terminal and run `brew install git`
+
+### [Sass](https://sass-lang.com/)
+Sass (Syntactically Awesome Style Sheets) is an extension of CSS that enables you to use things like variables, nested rules, inline imports and more. It also helps to keep things organised and allows you to create style sheets faster.
+There are [few options](https://sass-lang.com/install) for installing Sass globally. I used Ruby Sass, but looks like Dart Sass would be a good alternative.
+* To get the newest version of https://www.ruby-lang.org/en/](Ruby), run `brew install ruby`
+* To install Sass, run `sudo gem install sass`
+
