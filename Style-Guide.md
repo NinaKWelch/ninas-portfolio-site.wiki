@@ -20,15 +20,16 @@ Open Sans was designed with an upright stress, open forms and a neutral, yet fri
 
 ## Colors 
 
+![](http://res.cloudinary.com/ninaw/image/upload/v1522179729/Portfolio-site_colors_czsolp.png)
+
 **Anti-flash white (#f2f3f4)**
 * `background-color` for `body` and `.nav-menu`
 * `color` for `.logo`, `.btn-style:hover`, `.banner-text span`, `.nav-link:hover`, `.active`, `.language:hover` and `.language-active`
 * `fill` for `.nav-btn:hover`
 * `border` for `.nav-btn:hover`
 
-**Davy's Gray (#555)**
-* `color` for body, `.language:hover` and `.language-active`
-* `fill` for `.contact-link`
+**Light Gray (#d3d3d3)**
+* `background-color` for `.legal`
 
 **Silver (#c0c0c0)**
 * `background-color` for `.nav-link:hover` and `.active`
@@ -39,8 +40,9 @@ Open Sans was designed with an upright stress, open forms and a neutral, yet fri
 **Gray (#808080)**
 * `color` for `.legal`
 
-**Light Gray (#d3d3d3)**
-* `background-color` for `.legal`
+**Davy's Gray (#555)**
+* `color` for body, `.language:hover` and `.language-active`
+* `fill` for `.contact-link`
 
 **Crimson Red (#990000)**
 * `background-color` for `.container` and `.btn-style:hover` 
