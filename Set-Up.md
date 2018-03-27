@@ -61,5 +61,5 @@ GraphicsMagick is a robust collection of tools and libraries to read, write, and
     - Open Terminal and go to the project directory, ie. `cd name/project`
     - Run `npm init` to create a basic `package.json` 
 + Install the latest version of Grunt in the project folder with command `npm install grunt --save-dev`
-+ Create a basic `gruntfile.js`and place it in the project folder
++ Create `gruntfile.js`and place it in the project folder
      - More info at [https://gruntjs.com/getting-started](https://gruntjs.com/getting-started)
