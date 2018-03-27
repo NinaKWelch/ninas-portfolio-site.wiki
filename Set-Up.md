@@ -16,7 +16,7 @@ Node.js is an open-source, cross-platform JavaScript run-time environment that e
 * Open the Terminal and install Node.js globally via Homebrew with `brew install node`
 * If Node.js is already installed, run `brew update` and then `brew upgrade node`
 to ensure you're using the latest version
-* Once Node.js is installed, check that it has the latest version of **npm** JavaScript package manager (npm gets updated more frequently than Node.js). To test, run `npm -v`. If npm needs to be updated, run `npm install npm@latest -g`
+* Once Node.js is up to date, check that it has the latest version of **npm** JavaScript package manager (npm gets updated more frequently than Node.js). To test, run `npm -v`. If npm needs to be updated, run `npm install npm@latest -g`
 
 ## Installing other global packages
 
@@ -30,7 +30,21 @@ Git is a version control system for tracking changes in computer files and coord
 
 ### [Sass](https://sass-lang.com/)
 Sass (Syntactically Awesome Style Sheets) is an extension of CSS that enables you to use things like variables, nested rules, inline imports and more. It also helps to keep things organised and allows you to create style sheets faster.
+
 There are [few options](https://sass-lang.com/install) for installing Sass globally. I used Ruby Sass, but looks like Dart Sass would be a good alternative.
-* To get the newest version of https://www.ruby-lang.org/en/](Ruby), run `brew install ruby`
+* To get the newest version of [Ruby](https://www.ruby-lang.org/en/), run `brew install ruby`
 * To install Sass, run `sudo gem install sass`
 
+## [Image Magick](https://www.imagemagick.org/script/index.php)
+ImageMagick is a free and open-source software suite for displaying, converting, and editing raster image and vector image files
+* To install Image Magick, run `brew install imagemagick`
+
+## [Graphics Magick](http://www.graphicsmagick.org/)
+GraphicsMagick is a robust collection of tools and libraries to read, write, and manipulate an image in any of the more popular image formats including GIF, JPEG, PNG, PDF, and WebP. 
+* To install Image Magick, run `brew install graphicsmagick`
+
+## Homebrew manitenance
+* To check what packages are installed, run `brew list`
+* To check that Homebrew is up to date, run `brew update`
+* To update packages, run `brew upgrade`
+* To check if all packages are working without issues, run `brew doctor`
