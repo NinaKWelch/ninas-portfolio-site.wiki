@@ -36,6 +36,12 @@ Open Sans was designed with an upright stress, open forms and a neutral, yet fri
 * `fill` for `.nav-btn`
 * `border` for `.nav-btn`, `.nav-link` and `footer`
 
+**Gray (#808080)**
+* `color` for `.legal`
+
+**Light Gray (#d3d3d3)**
+* `background-color` for `.legal`
+
 **Crimson Red (#990000)**
 * `background-color` for `.container` and `.btn-style:hover` 
 * `color` for `.btn-style` and `.portfolio-item:hover`
