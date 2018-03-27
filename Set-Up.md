@@ -22,11 +22,11 @@ to ensure you're using the latest version
 
 ### [Grunt](https://gruntjs.com/)
 Grunt is a JavaScript task runner, a tool used to automatically perform frequent tasks such as minification, compilation, unit testing, and linting.
-* Go to Terminal and run `npm install -g grunt-cli`
+* To install Grunt, run `npm install -g grunt-cli`
 
 ### [Git](https://git-scm.com/)
 Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people.
-* Go to Terminal and run `brew install git`
+* To install Git, run `brew install git`
 
 ### [Sass](https://sass-lang.com/)
 Sass (Syntactically Awesome Style Sheets) is an extension of CSS that enables you to use things like variables, nested rules, inline imports and more. It also helps to keep things organised and allows you to create style sheets faster.
