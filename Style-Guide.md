@@ -1,22 +1,9 @@
 # Style Guide for the Portfolio Site
 
-  * [Fonts](#fonts)
   * [Colors](#colors)
-  * [Chapter 3](#chapter-3)
-
-## Fonts
-
-### [Oswald](https://fonts.google.com/specimen/Oswald)
-Oswald is a reworking of the classic style historically represented by the 'Alternate Gothic' sans serif typefaces.
-
-* Available in extra-light (200), light (300), regular (400), medium (500), semi-bold (600) and bold (700)
-* Used for logo fallback font (if no image is loaded) and banner font
-
-### [Open Sans](https://fonts.google.com/specimen/Open+Sans)
-Open Sans was designed with an upright stress, open forms and a neutral, yet friendly appearance. It was optimized for print, web, and mobile interfaces, and has excellent legibility characteristics in its letterforms.
-
-* Available in light (300), light italic (300), regular (400), regular italic (400), semi-bold (600), semi-bold italic (600) and bold (700)
-* Used as the basic font for the site
+  * [Fonts](#fonts)
+  * [Logo](#logo)
+  * [Buttons](#buttons)
 
 ## Colors 
 
@@ -49,3 +36,27 @@ Open Sans was designed with an upright stress, open forms and a neutral, yet fri
 * `color` for `.btn-style` and `.portfolio-item:hover`
 * `fill` for `.envelope:hover` and `.phone:hover`
 * `border` for `.btn-style` and `.portfolio-img`
+
+## Fonts
+
+![](http://res.cloudinary.com/ninaw/image/upload/v1522181648/Portfolio-site_fonts_pkc40a.png)
+
+### [Oswald](https://fonts.google.com/specimen/Oswald)
+Oswald is a reworking of the classic style historically represented by the 'Alternate Gothic' sans serif typefaces.
+
+* Available in extra-light (200), light (300), regular (400), medium (500), semi-bold (600) and bold (700)
+* Used for logo fallback font (if no image is loaded) and banner font
+
+### [Open Sans](https://fonts.google.com/specimen/Open+Sans)
+Open Sans was designed with an upright stress, open forms and a neutral, yet friendly appearance. It was optimized for print, web, and mobile interfaces, and has excellent legibility characteristics in its letterforms.
+
+* Available in light (300), light italic (300), regular (400), regular italic (400), semi-bold (600), semi-bold italic (600) and bold (700)
+* Used as the basic font for the site
+
+## Logo
+
+![](http://res.cloudinary.com/ninaw/image/upload/v1522182054/Portfolio-site_logo_xq7spe.png)
+
+## Buttons
+
+![](http://res.cloudinary.com/ninaw/image/upload/v1522183571/portfolio-site-buttons_kjarqk.png)
