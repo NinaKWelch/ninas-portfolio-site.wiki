@@ -8,7 +8,7 @@
 
 ## Colors 
 
-![](http://res.cloudinary.com/ninaw/image/upload/v1522179729/Portfolio-site_colors_czsolp.png)
+![](http://res.cloudinary.com/ninaw/image/upload/v1522247576/portfolio-site-colors_g2xot3.png)
 
 **Anti-flash white (#f2f3f4)**
 * `background-color` for `body` and `.nav-menu`
