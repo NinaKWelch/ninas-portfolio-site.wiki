@@ -4,6 +4,7 @@
   * [Fonts](#fonts)
   * [Logo](#logo)
   * [Buttons](#buttons)
+  * [Icons](#icons)
 
 ## Colors 
 
@@ -39,7 +40,7 @@
 
 ## Fonts
 
-![](http://res.cloudinary.com/ninaw/image/upload/v1522181648/Portfolio-site_fonts_pkc40a.png)
+![](http://res.cloudinary.com/ninaw/image/upload/v1522247241/portfolio-site-font_dyrtr3.png)
 
 ### [Oswald](https://fonts.google.com/specimen/Oswald)
 Oswald is a reworking of the classic style historically represented by the 'Alternate Gothic' sans serif typefaces.
@@ -60,3 +61,9 @@ Open Sans was designed with an upright stress, open forms and a neutral, yet fri
 ## Buttons
 
 ![](http://res.cloudinary.com/ninaw/image/upload/v1522183571/portfolio-site-buttons_kjarqk.png)
+
+## Icons
+
+![](http://res.cloudinary.com/ninaw/image/upload/v1522247243/portfolio-site-icons_oa2lg3.png)
+
+Icons by [Font Awesome](https://fontawesome.com/icons?d=gallery)
