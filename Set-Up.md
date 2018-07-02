@@ -24,6 +24,10 @@ to ensure you're using the latest version
 Grunt is a JavaScript task runner, a tool used to automatically perform frequent tasks such as minification, compilation, unit testing, and linting.
 * To install Grunt, run `npm install -g grunt-cli`
 
+### [Gulp](https://gulpjs.com/)
+Gulp is a toolkit for automating painful or time-consuming tasks in your development workflow, so you can stop messing around and build something.
+* To install Gulp, run `npm install --global gulp-cli`
+
 ### [Git](https://git-scm.com/)
 Git is a version control system for tracking changes in computer files and coordinating work on those files among multiple people.
 * To install Git, run `brew install git`
