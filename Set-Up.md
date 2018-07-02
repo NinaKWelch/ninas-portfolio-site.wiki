@@ -49,6 +49,8 @@ GraphicsMagick is a robust collection of tools and libraries to read, write, and
 * To update packages, run `brew upgrade`
 * To check if all packages are working without issues, run `brew doctor`
 
+[Homebrew FAQ](https://docs.brew.sh/FAQ)
+
 ***
 
 ## Setting up the project files
