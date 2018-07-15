@@ -6,7 +6,7 @@
 2. Install [Homebrew Package Manager for macOS](https://brew.sh/)
 3. Open the Terminal and install latest version of [Python Programming Language](https://www.python.org/) via Homebrew with `brew install python`
 4. In Terminal, open the project directory, ie. `cd name/project`
-5. Then run `python -m http.server 8000` (for Python 3)
+5. Then run `python3 -m http.server 8000` (for Python 3)
 6. To view the project, write http://127.0.0.1:8000 to the address bar in your browser
 7. To exit the local server, go to the terminal and press **control + C**
 
